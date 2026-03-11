@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+  background: linear-gradient(
+  120deg,
+  #ffffff,
+  #eef2ff,
+  #e8f7ff,
+  #ffeef8
+  );
+}
+
+
+/* NAVBAR-START */
+.navbar {
+    background: transparent;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 0, 0, 0.01);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px;
+    width: 100%;
+    position: absolute;
+}
+
+.logo {
+    font-family: orbitron;
+    font-size: 40px;
+    font-weight: lighter;
+    color: #1A1A1A;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-menu li {
+    list-style: none;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 20px;
+}
+
+.nav-menu li a{
+    list-style: none;
+    text-decoration: none;
+    color: #1A1A1A;
+}
+
+.nav-menu li a:hover {
+    color: #1A1A1A;
+}
+
+.sign-in {
+    gap: 30px;
+    display: flex;
+}
+
+.sign-in button{
+    background: linear-gradient(135deg,#7B61FF,#51c5df);
+    border: none;
+    padding: 12px 26px;
+    font-weight: bold;
+    color: white;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.sign-in button:hover{
+    transform:translateY(-1px);
+    box-shadow:0 10px 30px rgba(123,97,255,0.4);
+}
+
+/* NAVBAR-END */
+
+
+/* HERO - SECTION */
+.gradient-blob{
+  position:absolute;
+  width:600px;
+  height:600px;
+  background: radial-gradient(circle,#7B61FF40,#5CE1FF20,transparent);
+  filter: blur(120px);
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    color :#1A1A1A;
+
+}
+
+
+.hero-content {
+    
+}
+
+
+.welcome-to {
+    display: inline-block;
+    font-family: poppins;
+    font-size: 30px;
+    background: #1A1A1A;
+    color: #ffffff;
+    border-radius: 20px;
+    font-weight: 200;
+    padding: 1px 20px;
+}
+
+
+
+.hero-title {
+    font-family: orbitron;
+    font-weight: 700;
+    font-size: 100px;
+    text-shadow: 0 0 30px #ffffff;
+    
+}
+
+.hero-subtitle {
+    font-family: poppins;
+    font-weight: 300;
+    font-size: 35px;
+    color: #6B6B6B;
+}
+
+.hero-button button{
+    background: #9F5BFF;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 20px;
+    border-radius: 8px ;
+    color: white;
+    font-family: poppins;
+    font-weight: 700;
+    border: 1px solid white;
+    box-shadow: 10px 10px 20px #a5a4a4;
+}
+
+.hero-button button:hover {
+    cursor: pointer;
+    transition: all 0.2s    ;
+    box-shadow: 10 10 20px #9F5BFF;
+}
