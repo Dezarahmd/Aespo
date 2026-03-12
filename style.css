@@ -164,27 +164,117 @@ body{
 
 /* ABOUT SECTION  START*/
 .about {    
-    align-items: center;
-    min-height: 100vh;
+    padding: 100px 10%;
+    min-height: 1100px;
     display: flex;
+    align-items: center;
+    position: relative;
 }
 
-.about-content {
-    line-height: 1.5;
-    padding-left: 5rem;
+
+.about-container {
+    display: flex;
+    gap: 50px;
 }
 
-.about h2 {
-    color: #1A1A1A;
+.about-text {
+    max-width: 600px;
+    margin-top: 5%;
+    padding:30px;
+    border-radius:20px;
+}
+
+.about-text h2 {
+    margin-bottom: 20px;
     font-family: orbitron;
-    font-weight: bold;
-    margin-bottom: 50px;
-    font-size: 50px;
+    font-weight: bolder;
+    font-size: 3rem;
 }
 
-.about p {
-    color: #1A1A1A;
+.about-text p {
+    line-height: 1.7;
     font-family: poppins;
-    font-size: large;
-    max-width: 450px;
+    font-size: 1.1rem;
+}
+
+.about-img{
+    width: 50%;
+    height: auto;
+    filter: drop-shadow(0px 25px 35px rgba(0,0,0,0.35));
+    transition: transform 0.4s ease, filter 0.4s ease;
+    margin-bottom: 10%;
+}
+
+.about-image img:hover{
+  transform: translateY(-18px) scale(1.05);
+  filter: drop-shadow(0px 35px 45px rgba(0,0,0,0.45));
+}
+
+.about-image::before{
+  content:"";
+  position:absolute;
+  width:400px;
+  height:400px;
+  background: radial-gradient(circle, rgba(140,120,255,0.4), transparent);
+  filter: blur(100px);
+  z-index:-1;
+}
+
+.about-stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 30px;
+    margin-top: 20px;
+}
+
+.about-stats h3 {
+    font-size: 0.9rem;
+    font-family: poppins;
+    color:#7C6CFF;
+}
+
+.about-stats span {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    font-family: poppins;
+    color:#4b5563;
+}
+
+.stats-card {
+    background: #ffffff;
+    padding: 10px 15px;
+    border-radius: 10px;
+    width: 7rem;
+}
+
+.about-btn {
+    text-decoration: none;
+    background:linear-gradient(90deg,#8a5cff,#4dd4ff);
+    border-radius: 30px;
+    padding: 12px 26px;
+    color: white;
+    font-family: poppins;
+    font-weight: 500;
+    transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background-position 0.5s ease;
+    display: inline-block;
+}
+
+.about-btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 25px rgba(138,92,255,0.4);
+}
+
+.about::before{
+  content:"";
+  position:absolute;
+  width:500px;
+  height:500px;
+  background:radial-gradient(circle, rgba(140,120,255,0.25), transparent);
+  filter:blur(120px);
+  left:10%;
+  top:20%;
+  z-index:-1;
 }
